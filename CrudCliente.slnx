@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/SCRIPTSQL/">
+    <File Path="SCRIPT.sql" />
+  </Folder>
+  <Project Path="CrudCliente/CrudCliente.csproj" />
+</Solution>
